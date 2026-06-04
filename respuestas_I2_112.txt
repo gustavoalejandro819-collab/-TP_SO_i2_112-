@@ -9,3 +9,15 @@ si, beta puede actualizar correctamente al estado que dejó beta
 d-¿Los datos que tenía en mi repositorio , editados por mi, se pierden si quiero actualizar
 el fork?
 no, no se eliminan solo se actualizan.
+
+ALFA (Brian Bracamonte):
+
+git clone lo utiliza Gustavo Gonzalez , Lukas Sandoval y  Brian Bracamonte para descargarlo localmente al repositorio
+
+git status para verificar el estados de los archivos 
+
+git add su utiliza para subir un archivo  al repositorio y los utilizan los tres integrantes
+
+git commit -m se usa para guardar los cambios
+
+git push es el que guarda los datos al repositorio 
