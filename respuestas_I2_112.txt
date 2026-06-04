@@ -1,3 +1,8 @@
+gamma(Lukas Sandoval):
+a-¿Cómo actualizo mi repositorio, al estado que esté el repo que hice FORK?
+Desde el bash pongo el comando "git clone HTTPS" para actualizar.
+b-¿Puede ALFA actualizar su FORK al estado del fork de GAMMA?
+Si, puede
 beta(gustavo gonzalez):
 c-¿Puede GAMMA actualizar su FORK al estado del fork de ALFA?
 si, beta puede actualizar correctamente al estado que dejó beta
